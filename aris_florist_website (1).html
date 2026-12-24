@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aris Florist melayani bunga papan, buket, standing flower, dan dekorasi bunga untuk berbagai acara.">
+  <title>Aris Florist | Hadirkan Keindahan di Setiap Momen</title>
+  <style>
+    :root{--green:#174d38;--green2:#2d7654;--cream:#fffaf2;--pink:#f3d9df;--ink:#26352d}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+    header{background:rgba(255,250,242,.96);position:sticky;top:0;z-index:5;border-bottom:1px solid #e8e2d8}
+    .nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-family:Georgia,serif;font-size:25px;font-weight:bold;color:var(--green);letter-spacing:.5px}
+    .brand span{display:block;font:11px Arial,sans-serif;letter-spacing:3px;color:#9b6c78;text-align:center}
+    nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:var(--green);text-decoration:none;font-weight:bold;font-size:14px}
+    .hero{background:linear-gradient(115deg,rgba(15,57,40,.91),rgba(45,118,84,.78)),radial-gradient(circle at 80% 20%,#e8b9c6,transparent 35%);color:white;padding:86px 22px}
+    .hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px}
+    .eyebrow{color:#f4d7df;letter-spacing:3px;font-size:12px;font-weight:bold}
+    h1{font:clamp(38px,6vw,64px)/1.08 Georgia,serif;margin:14px 0}
+    .hero p{max-width:580px;font-size:18px;color:#f4f2ec}
+    .btn{display:inline-block;background:#f1cbd5;color:#214b38;text-decoration:none;font-weight:bold;padding:13px 22px;border-radius:30px;margin-top:14px}
+    .flower-art{font-size:clamp(100px,20vw,190px);text-align:center;filter:drop-shadow(0 12px 12px #163d2c)}
+    section{padding:66px 22px}.wrap{max-width:1100px;margin:auto}
+    .section-title{text-align:center;margin-bottom:34px}.section-title small{color:#a36e7c;letter-spacing:3px;font-weight:bold}
+    h2{font:clamp(30px,4vw,42px) Georgia,serif;color:var(--green);margin:7px 0}
+    .intro{text-align:center;max-width:700px;margin:0 auto;color:#5d6a61}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+    .service{background:white;border:1px solid #eee5e2;border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #264b3510}
+    .service-art{height:155px;display:grid;place-items:center;font-size:72px;background:linear-gradient(135deg,#f8e8ec,#e7f0e7)}
+    .service-body{padding:20px}.service h3{color:var(--green);margin:0 0 8px;font: bold 22px Georgia,serif}
+    .service p{margin:0;color:#657168;font-size:14px}
+    .about{background:#eef3eb}.about-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
+    .about-mark{background:#dce9dc;border-radius:24px;padding:35px;text-align:center;font-size:100px}
+    .about p{color:#56645a}
+    .contact{background:var(--green);color:white;text-align:center}.contact h2{color:white}.contact p{color:#e6eee8}
+    .contact .btn{background:#f1cbd5}
+    footer{background:#103a2a;color:#dce8df;text-align:center;padding:22px;font-size:13px}
+    @media(max-width:720px){.hero-inner,.about-inner{grid-template-columns:1fr}.flower-art{order:-1;font-size:110px}.grid{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}nav{gap:13px}.hero{padding:55px 22px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">ARIS FLORIST<span>FLOWERS & DECORATION</span></div>
+    <nav>
+      <a href="#beranda">Beranda</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="beranda">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">KEINDAHAN UNTUK SETIAP MOMEN</div>
+        <h1>Ungkapkan Perasaan Melalui Bunga</h1>
+        <p>Aris Florist membantu menyampaikan ucapan, perhatian, dan kebahagiaan melalui rangkaian bunga yang indah dan berkesan.</p>
+        <a class="btn" href="https://wa.me/628133407551?text=Halo%20Aris%20Florist%2C%20saya%20ingin%20bertanya%20tentang%20pesanan%20bunga." target="_blank" rel="noopener">Pesan melalui WhatsApp</a>
+      </div>
+      <div class="flower-art" aria-hidden="true">💐</div>
+    </div>
+  </section>
+
+  <section id="layanan">
+    <div class="wrap">
+      <div class="section-title"><small>PRODUK & LAYANAN</small><h2>Rangkaian untuk Momen Istimewa</h2></div>
+      <p class="intro">Pilihan rangkaian bunga untuk menyampaikan ucapan dan memperindah berbagai acara. Hubungi kami untuk menanyakan desain dan harga.</p>
+      <div class="grid">
+        <article class="service"><div class="service-art">🌸</div><div class="service-body"><h3>Bunga Papan</h3><p>Untuk ucapan selamat, pernikahan, pembukaan usaha, dan turut berduka cita.</p></div></article>
+        <article class="service"><div class="service-art">💐</div><div class="service-body"><h3>Buket Bunga</h3><p>Hadiah penuh makna untuk ulang tahun, wisuda, hari spesial, dan orang tersayang.</p></div></article>
+        <article class="service"><div class="service-art">🌷</div><div class="service-body"><h3>Standing Flower</h3><p>Rangkaian bunga berdiri untuk mempercantik ruangan dan acara istimewa.</p></div></article>
+        <article class="service"><div class="service-art">🌿</div><div class="service-body"><h3>Dekorasi Pernikahan</h3><p>Sentuhan bunga untuk pelaminan dan suasana hari bahagia.</p></div></article>
+        <article class="service"><div class="service-art">🌼</div><div class="service-body"><h3>Dekorasi Acara</h3><p>Hiasan bunga untuk acara keluarga, pertemuan, dan kegiatan lainnya.</p></div></article>
+        <article class="service"><div class="service-art">🎁</div><div class="service-body"><h3>Pesanan Khusus</h3><p>Punya ide atau kebutuhan rangkaian sendiri? Mari diskusikan bersama kami.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="tentang">
+    <div class="wrap about-inner">
+      <div class="about-mark">🌺</div>
+      <div><div class="eyebrow" style="color:#9b6c78">TENTANG KAMI</div><h2>Aris Florist</h2>
+        <p>Kami percaya setiap bunga memiliki cerita. Dengan perhatian pada detail dan keindahan rangkaian, Aris Florist ingin membantu setiap pelanggan menyampaikan pesan terbaik di momen berharga.</p>
+        <p><strong>Area layanan:</strong> Paguyangan, Bumiayu, dan sekitarnya. Ketersediaan pengantaran dapat dikonfirmasi melalui WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="kontak">
+    <div class="wrap">
+      <div class="section-title"><small style="color:#f1cbd5">HUBUNGI KAMI</small><h2>Ingin Memesan Bunga?</h2></div>
+      <p>Ceritakan kebutuhan dan acara Anda. Kami siap membantu membicarakan pilihan rangkaian bunga.</p>
+      <a class="btn" href="https://wa.me/628133407551?text=Halo%20Aris%20Florist%2C%20saya%20ingin%20memesan%20bunga." target="_blank" rel="noopener">Chat Aris Florist</a>
+      <p style="margin-top:22px">WhatsApp: 0813-3407-551</p>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Aris Florist · Hadirkan keindahan di setiap momen.</footer>
+</body>
+</html>
